@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sumit & Tanushka | Royal Wedding Invitation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'royal-maroon': '#800020',
+              'royal-gold': '#C5A059',
+              'royal-gold-dark': '#9A7B3E',
+              'royal-cream': '#FFFDF5',
+              'royal-cream-dark': '#F5F0E1',
+              'royal-green': '#1A4D2E',
+              'royal-pink': '#FADADD',
+            },
+            fontFamily: {
+              'script': ['"Pinyon Script"', 'cursive'],
+              'hindi': ['"Noto Serif Devanagari"', 'serif'],
+              'serif': ['"Cormorant Garamond"', 'serif'],
+              'title': ['"Great Vibes"', 'cursive'],
+            },
+            backgroundImage: {
+              'paper-texture': "url('https://www.transparenttextures.com/patterns/cream-paper.png')",
+              'mandala-pattern': "url('https://www.transparenttextures.com/patterns/arabesque.png')",
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'spin-slow': 'spin 30s linear infinite',
+              'petal-fall': 'fall 10s linear infinite',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'marquee': 'marquee 30s linear infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              },
+              fall: {
+                '0%': { transform: 'translateY(-10vh) rotate(0deg)', opacity: '1' },
+                '100%': { transform: 'translateY(100vh) rotate(360deg)', opacity: '0' },
+              },
+              marquee: {
+                '0%': { transform: 'translateX(100%)' },
+                '100%': { transform: 'translateX(-100%)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FFFDF5;
+        overflow-x: hidden;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #F5F0E1; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #800020; 
+        border: 2px solid #F5F0E1;
+        border-radius: 8px;
+      }
+      .ornamental-border {
+        border: 2px solid #C5A059;
+        position: relative;
+      }
+      .ornamental-border::before, .ornamental-border::after {
+        content: "✤";
+        position: absolute;
+        color: #C5A059;
+        background: #FFFDF5;
+        padding: 0 10px;
+        font-size: 1.5rem;
+      }
+      .ornamental-border::before { top: -18px; left: 50%; transform: translateX(-50%); }
+      .ornamental-border::after { bottom: -18px; left: 50%; transform: translateX(-50%); }
+
+      /* Utility for text stroke */
+      .text-stroke-gold {
+        -webkit-text-stroke: 1px #C5A059;
+        color: transparent;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.25",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
